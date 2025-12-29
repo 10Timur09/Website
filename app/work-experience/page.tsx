@@ -10,7 +10,8 @@ const WorkExperiencePage = () => {
       <main style={styles.main}>
         <h1 style={styles.heading}>Work Experience</h1>
         <p style={styles.paragraph}>
-          This page details my professional work experience.
+          1. Hong Kong Motion Expert (Data Strategy Analyst) - June 2025 to August 2025
+          2. Bridge AI Gaming (Intern Software Engineer) - December 2025 to February 2026
         </p>
       </main>
       <footer style={styles.footer}>

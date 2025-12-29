@@ -8,9 +8,9 @@ const HomePage = () => {
     <div style={globalStyles.container}>
       <Navbar />
       <main style={globalStyles.main}>
-        <h1 style={globalStyles.heading}>Welcome to My Professional Website</h1>
+        <h1 style={globalStyles.heading}>Welcome to Timur's website</h1>
         <p style={globalStyles.paragraph}>
-          This is the main page of your application.
+          This is the main page.
         </p>
         <div style={styles.iconContainer}>
           <a href="/stats" style={styles.icon}>

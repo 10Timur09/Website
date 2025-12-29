@@ -10,7 +10,7 @@ const AboutPage = () => {
       <main style={styles.main}>
         <h1 style={styles.heading}>About Us</h1>
         <p style={styles.paragraph}>
-          We are dedicated to providing high-quality content and services.
+          I am a sophomore student at HKBU, CS & Statistics. Claim to be coder. NIS alumni. Guitar enjoyer.
         </p>
       </main>
       <footer style={styles.footer}>
